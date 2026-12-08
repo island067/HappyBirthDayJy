@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f2f2">
+  <meta name="description" content="張愛玲的生平與作品。">
+  <title>張愛玲 — 生平</title>
+  <link rel="preload" href="./portrait.png" as="image">
+  <script type="module" crossorigin src="./assets/index-BbnLkLZ_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DbzMuJ0l.css">
+</head>
+<body>
+  <button type="button" class="index-curtain" id="index-curtain" aria-label="關閉索引" hidden></button>
+  <header class="nav-shell" id="nav-shell">
+    <nav class="main-nav" aria-label="主要導覽">
+      <a href="./" class="brand" id="home" aria-label="張愛玲首頁">張愛玲</a>
+      <a href="./" data-group="life" aria-current="page">生平</a>
+      <a href="?section=works" data-group="works">作品</a>
+      <button type="button" id="toggle-index" aria-expanded="false" aria-controls="index-panel"><span id="index-label">索引</span><i aria-hidden="true"></i></button>
+      <button type="button" data-snow-toggle aria-label="飄雪" aria-pressed="false">雪</button>
+      <button type="button" data-music-toggle aria-label="背景樂" aria-pressed="true">樂</button>
+      <a href="./eileen-chang-archive.zip" download="張愛玲-完整資源包.zip" data-download-bundle aria-label="下載完整資源包" title="下載完整資源包">下載</a>
+    </nav>
+    <section id="index-panel" class="index-panel" aria-label="展件索引" hidden><ol id="index-list"></ol></section>
+  </header>
+
+  <main>
+    <section class="gallery" id="gallery" tabindex="0" aria-label="光盤展櫃" aria-describedby="gallery-keys">
+      <p class="sr-only" id="gallery-keys">用左右方向鍵瀏覽。按 Enter 開啟資料，或按空白鍵翻面。</p>
+      <header class="metadata" id="metadata">
+        <h1 id="display-title">上海</h1>
+        <dl class="rules" id="display-rules"></dl>
+      </header>
+      <div class="disc-stage" id="stage"><div class="disc-track" id="track"></div></div>
+      <div class="birthday-note" id="birthday-note" hidden>
+        <p><span>Jy，生日快樂！</span></p>
+        <p><span>歲歲常相見，妹子要幸福</span></p>
+      </div>
+      <div class="captions" id="captions">
+        <div><span class="stars" aria-hidden="true">★★★★★</span><small id="caption-label">生平</small><p id="caption-context">出生於上海</p></div>
+        <div><span class="stars" aria-hidden="true">★★★★★</span><small id="caption-source-label" hidden>文獻</small><p id="caption-source">翠遠並不快樂</p></div>
+      </div>
+      <p id="announcement" class="sr-only" aria-live="polite"></p>
+    </section>
+
+    <article class="entry" id="entry" hidden>
+      <section class="entry-header">
+        <h1 id="entry-title" tabindex="-1"></h1>
+        <p class="entry-line" id="entry-context"></p>
+        <dl class="rules entry-rules" id="entry-rules"></dl>
+        <div class="entry-actions">
+          <button id="back-to-gallery" type="button">返回展櫃</button>
+          <a id="entry-source" target="_blank" rel="noopener noreferrer">查閱資料</a>
+        </div>
+        <i class="registration top-left" aria-hidden="true"></i><i class="registration top-right" aria-hidden="true"></i>
+        <i class="registration bottom-left" aria-hidden="true"></i><i class="registration bottom-right" aria-hidden="true"></i>
+      </section>
+      <section class="entry-feature" id="entry-feature" aria-label="展件影像">
+        <figure class="entry-image" id="entry-image"></figure>
+        <div class="feature-lines" id="feature-lines" aria-hidden="true"></div>
+        <button id="open-projection" class="feature-open" type="button">查看影像</button>
+      </section>
+      <section class="entry-reading" aria-label="展件介紹">
+        <p id="entry-description"></p>
+        <p id="entry-note"></p>
+      </section>
+      <button type="button" class="next-entry" id="next-entry">
+        <span class="next-copy" id="next-copy"></span>
+        <span class="next-current" id="next-current" aria-hidden="true"></span>
+        <span class="next-disc" id="next-disc">
+          <span class="next-disc-plane">
+            <svg class="next-rim" viewBox="0 0 100 100" aria-hidden="true">
+              <path pathLength="100" d="M11.2 25.1C16.9 16.4 25.6 10.4 35.2 6.9C40.6 4.9 46 3.8 51.8 3.7C61.6 3 71.4 6.8 79 13.2C87.1 18.9 92.3 27.5 94.8 37.2"/>
+              <path pathLength="100" d="M11.2 25.1C6 33.4 2.9 43.6 3.9 53.5C4.3 63.4 8.4 73.8 15.1 80.9C22.1 88.6 31.8 94.2 41.8 95.3C52.2 97.4 63.5 95 72.4 89.5C81.5 84.5 89.3 76.3 92.7 66.5C96.5 57.5 98 47.5 94.8 37.2"/>
+              <circle cx="11.2" cy="25.1" r=".25"/>
+            </svg>
+          </span>
+        </span>
+        <span class="next-label">下一件</span>
+      </button>
+    </article>
+  </main>
+
+  <div class="scene-cover" id="scene-cover" aria-hidden="true"></div>
+  <div class="snow-layer" aria-hidden="true"></div>
+
+  <dialog class="projection" id="projection" aria-label="展件影像">
+    <div class="projection-frame" id="projection-frame">
+      <div class="projection-art" id="projection-art"></div>
+      <div class="snow-layer" aria-hidden="true"></div>
+      <div class="projection-controls">
+        <button type="button" id="close-projection">關閉</button>
+        <span id="projection-title"></span>
+        <button type="button" data-snow-toggle aria-label="飄雪" aria-pressed="false">雪</button>
+        <button type="button" data-music-toggle aria-label="背景樂" aria-pressed="true">樂</button>
+        <button type="button" id="expand-projection">全螢幕</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
